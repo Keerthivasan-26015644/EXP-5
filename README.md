@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** Keerthivasan.C| | **Reg. No.:** 26015644 | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** 28-11-2026 | | **Batch / Section:** 26ODJ108| |
 
 ---
 
@@ -61,15 +61,13 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ### A. Line regulation
 
-*[ Insert the line regulation circuit diagram here ]*
+<img width="1494" height="978" alt="c1" src="https://github.com/user-attachments/assets/4e0c29e2-a4d6-4b1a-9f96-43ee9b634ef0" />
 
-**Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-*[ Insert the load regulation circuit diagram here ]*
+<img width="1494" height="1004" alt="c2" src="https://github.com/user-attachments/assets/5e680759-056b-414c-bae9-10016599653b" />
 
-**Figure 2:** Zener voltage regulator – load regulation
 
 ## SIMULATION USING PROTEUS
 
@@ -77,15 +75,13 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation – simulation
 
-*[ Paste the Proteus line regulation simulation screenshot here ]*
+<img width="1038" height="657" alt="s1" src="https://github.com/user-attachments/assets/55c491b8-5d8f-4023-b59c-7326d3a7a5b2" />
 
-**Figure 3:** Proteus simulation – line regulation
 
 ### B. Load regulation – simulation
 
-*[ Paste the Proteus load regulation simulation screenshot here ]*
+<img width="1041" height="692" alt="s2" src="https://github.com/user-attachments/assets/56f116cc-b408-4c12-8e5d-0d29546da410" />
 
-**Figure 4:** Proteus simulation – load regulation
 
 ## TABULATION
 
@@ -127,13 +123,13 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation (Vin vs Vo)
 
-*[ Paste / draw the line regulation graph here ]*
+<img width="1600" height="819" alt="mg1" src="https://github.com/user-attachments/assets/eae8fc21-96af-41b9-803c-02bb6240197f" />
 
-**Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
 
-*[ Paste / draw the load regulation graph here ]*
+<img width="1600" height="922" alt="mg2" src="https://github.com/user-attachments/assets/a21306da-6025-4197-bc9d-3748448f7d3f" />
+
 
 **Figure 6:** Load regulation characteristics
 
